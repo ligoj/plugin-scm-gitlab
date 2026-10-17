@@ -184,7 +184,7 @@ public class GitlabPluginResource extends AbstractToolPluginResource implements 
 	}
 
 	@Override
-	public void link(final int subscription) throws IOException {
+	public void link(final int subscription) {
 		validateProject(subscriptionResource.getParameters(subscription));
 	}
 
